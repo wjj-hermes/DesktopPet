@@ -1,0 +1,4 @@
+@echo off
+chcp 65001 >nul
+echo ?????????...
+pythonw "D:\DesktopPet\pet.py"
